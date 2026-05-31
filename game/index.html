@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/tode.svg" />
+    <meta name="viewport" content="width=device-width" />
+    <title>Game</title>
+  </head>
+  <body>
+   <div class="score-container">
+     <div class="score">Score: 0</div>
+     <div class="level">Level: 1</div>
+     <div class="shots">Shots: 5</div>
+   </div>
+   <div class="game-over" style="display: none;">
+     <h1>GAME OVER</h1>
+     <p>Press SPACE to restart</p>
+   </div>
+   <div class="congrats" style="display: none;">
+     <h1>CONGRATULATIONS!</h1>
+     <p>Level Up!</p>
+   </div>
+   <canvas class="game"></canvas>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,52 @@
+body {
+  margin: 0;
+  overflow: hidden;
+}
+
+.score-container {
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 40px;
+  color: white;
+  font-family: Arial, sans-serif;
+  font-size: 24px;
+  font-weight: bold;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  pointer-events: none;
+  user-select: none;
+}
+
+.game-over, .congrats {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(0, 0, 0, 0.8);
+  padding: 40px;
+  text-align: center;
+  border-radius: 10px;
+  font-family: Arial, sans-serif;
+  z-index: 100;
+}
+
+.game-over {
+  color: red;
+}
+
+.congrats {
+  color: #00ff00;
+}
+
+.game-over h1, .congrats h1 {
+  margin: 0;
+  font-size: 48px;
+}
+
+.game-over p, .congrats p {
+  color: white;
+  margin-top: 20px;
+  font-size: 20px;
+}
